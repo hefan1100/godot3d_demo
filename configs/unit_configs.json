@@ -1,0 +1,105 @@
+{
+  "unit_types": {
+	"warrior": {
+	  "name": "战士",
+	  "description": "基础近战单位",
+	  "base_health": 100,
+	  "base_damage": 15,
+	  "attack_speed": 1.0,
+	  "move_speed": 5.0,
+	  "attack_range": 2.0,
+	  "color": "#FF0000",
+	  "scale": 1.0,
+	  "collision_radius": 0.5,
+	  "collision_height": 1.8,
+	  "upgrade_paths": ["elite_warrior", "berserker"],
+	  "abilities": ["charge", "taunt"],
+	  "model_path": "res://models/warrior.glb",
+	  "icon": "res://icons/warrior.png"
+	},
+	
+	"archer": {
+	  "name": "弓箭手",
+	  "description": "远程攻击单位",
+	  "base_health": 70,
+	  "base_damage": 20,
+	  "attack_speed": 1.5,
+	  "move_speed": 4.5,
+	  "attack_range": 15.0,
+	  "color": "#00FF00",
+	  "scale": 0.9,
+	  "collision_radius": 0.4,
+	  "collision_height": 1.7,
+	  "upgrade_paths": ["elite_archer", "sniper"],
+	  "abilities": ["rapid_fire", "poison_arrow"],
+	  "model_path": "res://models/archer.glb",
+	  "icon": "res://icons/archer.png"
+	},
+	
+	"mage": {
+	  "name": "法师",
+	  "description": "魔法攻击单位",
+	  "base_health": 60,
+	  "base_damage": 25,
+	  "attack_speed": 2.0,
+	  "move_speed": 4.0,
+	  "attack_range": 10.0,
+	  "color": "#0000FF",
+	  "scale": 0.9,
+	  "collision_radius": 0.4,
+	  "collision_height": 1.7,
+	  "upgrade_paths": ["archmage", "elementalist"],
+	  "abilities": ["fireball", "shield"],
+	  "model_path": "res://models/mage.glb",
+	  "icon": "res://icons/mage.png"
+	}
+  },
+  
+  "upgrades": {
+	"elite_warrior": {
+	  "name": "精英战士",
+	  "health_multiplier": 1.5,
+	  "damage_multiplier": 1.5,
+	  "new_abilities": ["whirlwind"],
+	  "model_path": "res://models/elite_warrior.glb"
+	},
+	"berserker": {
+	  "name": "狂战士",
+	  "health_multiplier": 1.2,
+	  "damage_multiplier": 2.0,
+	  "new_abilities": ["rage"],
+	  "model_path": "res://models/berserker.glb"
+	}
+  },
+  
+  "abilities": {
+	"charge": {
+	  "name": "冲锋",
+	  "description": "快速冲向敌人",
+	  "cooldown": 10.0,
+	  "range": 8.0,
+	  "damage_multiplier": 1.5
+	},
+	"taunt": {
+	  "name": "嘲讽",
+	  "description": "吸引敌人攻击",
+	  "cooldown": 15.0,
+	  "duration": 5.0,
+	  "range": 6.0
+	},
+	"rapid_fire": {
+	  "name": "速射",
+	  "description": "短时间内快速射击",
+	  "cooldown": 12.0,
+	  "duration": 3.0,
+	  "attack_speed_multiplier": 2.0
+	},
+	"fireball": {
+	  "name": "火球术",
+	  "description": "发射火球攻击敌人",
+	  "cooldown": 8.0,
+	  "damage_multiplier": 2.0,
+	  "range": 12.0
+	}
+  }
+}
